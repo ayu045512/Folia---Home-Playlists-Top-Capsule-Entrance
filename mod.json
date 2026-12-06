@@ -2,7 +2,7 @@
   "folium": 2,
   "id": "folia-home-playlists-top-capsule-entrance",
   "name": "音源胶囊与队列封面",
-  "version": "1.0.0",
+  "version": "V1.0.0",
   "folia": "0.8.2",
   "description": "在「顶部胶囊入口」勾选首页音源，点击胶囊直接切换，并在队列里显示 32 像素专辑封面。",
   "client": "client.mjs",
